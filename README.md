@@ -1,40 +1,36 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1E293B,80:6D597A,100:FBCFE8&height=215&section=header&text=Lakshmi%20Krishna&fontSize=44&fontColor=FFF1F2&animation=fadeIn&fontAlignY=38&desc=First-Year%20Computer%20Science%20Student&descSize=17&descAlignY=58" width="100%" alt="Moonlit Sakura Header" />
+  <img src="./banner-official.svg" width="100%" alt="Moonlit Sakura Banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=D47498&center=true&vCenter=true&width=640&lines=Welcome+to+my+GitHub+profile+%F0%9F%8C%B8;Learning+Python+%26+building+simple+web+applications;Growing+steadily%2C+one+project+at+a+time+%F0%9F%8C%99" alt="Typing Intro" />
-</div>
-
-<div align="center">
-  <sub>🌙 &nbsp;·&nbsp; 🌸 &nbsp;·&nbsp; 〰️</sub>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=D47498&center=true&vCenter=true&width=640&lines=First-Year+Computer+Science+Student+%F0%9F%8C%B8;Building+with+Python%2C+Web+Technologies+%26+Render;Growing+steadily+through+coursework+%26+projects+%F0%9F%8C%99" alt="Typing Intro" />
 </div>
 
 <br/>
 
-## 🌸 &nbsp;About Me
+## 🎓 &nbsp;Student Profile
 
-Hi there 👋 I'm a **First-Year Computer Science Student** beginning my journey into programming and software development. I enjoy learning calmly from the ground up—exploring how technology works and building clean, simple projects along the way.
+Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student** beginning my journey into programming and software development. I enjoy learning fundamentals from the ground up and turning new concepts into clean, practical projects.
 
 <div align="center">
 
 | &nbsp; | &nbsp; |
 | :--- | :--- |
-| 🌙 **Role** | First-Year Computer Science Student |
-| 🌸 **Currently Learning** | Python (Beginner), Web Development & Git |
-| 🌊 **Current Focus** | Building simple web applications & deploying Python apps |
-| ✨ **Mindset** | Starting with curiosity and improving step by step *(will evolve over time)* |
+| 🎓 **Status** | First-Year Computer Science Student |
+| 🌸 **Core Focus** | Python Programming · Web Foundations · Git & GitHub |
+| 🌊 **Currently Building** | Simple web applications & deployed Python projects |
+| 📚 **Learning Goal** | Strengthening CS fundamentals and clean coding habits *(evolving over time!)* |
 | 💫 **Pronouns** | She / Her |
 
 </div>
 
 <br/>
 
-## 🌊 &nbsp;What I'm Learning & Building
+## 📚 &nbsp;What I'm Learning & Coursework
 
-- 🐍 **Programming Foundations:** Practicing Python syntax, problem-solving, and clean logic from scratch
-- 🌐 **Web Applications:** Exploring how HTML, CSS, and JavaScript come together to create simple, thoughtful web experiences
-- ☁️ **Hosting & Workflow:** Deploying Python projects on Render and managing code with Git, GitHub, and VS Code
+- 🐍 **Programming Foundations:** Practicing Python syntax, algorithms, loops, and structured problem-solving
+- 🌐 **Web Development Basics:** Building responsive, simple web interfaces with HTML5, CSS3, and JavaScript
+- ☁️ **Deployment & Workflow:** Hosting Python web apps on Render and collaborating with Git, GitHub, and VS Code
 
 <br/>
 
@@ -59,14 +55,14 @@ Hi there 👋 I'm a **First-Year Computer Science Student** beginning my journey
 
 <br/>
 
-## 🪷 &nbsp;Approach to Learning
+## 🪷 &nbsp;Study & Project Approach
 
 | &nbsp; | Stage | Practice |
 | :---: | :--- | :--- |
-| 🌱 | **Explore** | Understand core fundamentals and read documentation carefully |
-| 🌸 | **Create** | Build small scripts and simple web apps from scratch |
-| 🌊 | **Refine** | Debug patiently, learn from errors, and keep code clean |
-| 🌙 | **Grow** | Carry every lesson forward into more meaningful projects |
+| 🌱 | **Study** | Learn core CS principles and read documentation carefully |
+| 🌸 | **Build** | Write small Python scripts and simple web apps from scratch |
+| 🌊 | **Debug** | Trace errors patiently and understand how things work under the hood |
+| 🌙 | **Improve** | Refactor coursework and carry lessons into the next project |
 
 <br/>
 
@@ -89,7 +85,7 @@ Hi there 👋 I'm a **First-Year Computer Science Student** beginning my journey
 
 ## 📫 &nbsp;Connect
 
-Thank you for visiting my profile. Feel free to explore my work or reach out:
+Thank you for visiting my student profile! Feel free to explore my work or connect with me:
 
 <div align="center">
 
@@ -98,17 +94,11 @@ Thank you for visiting my profile. Feel free to explore my work or reach out:
 </a>
 <a href="https://www.linkedin.com/in/lakshmi-krishna-3a8ba1442">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-BAE6FD?style=for-the-badge&logo=linkedin&logoColor=1E293B" alt="LinkedIn" />
-</a>
 
+</a>
 <a href="https://www.instagram.com/lk18_goat">
   <img src="https://img.shields.io/badge/Instagram-Follow-FBCFE8?style=for-the-badge&logo=instagram&logoColor=1E293B" alt="Instagram" />
 </a>
-
-<!-- Optional: uncomment if you want to add your email later
-<a href="mailto:YOUR_EMAIL">
-  <img src="https://img.shields.io/badge/Email-Contact-E2E8F0?style=for-the-badge&logo=gmail&logoColor=1E293B" alt="Email" />
-</a>
--->
 
 </div>
 
@@ -116,7 +106,7 @@ Thank you for visiting my profile. Feel free to explore my work or reach out:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=125&color=0:E0F2FE,40:BAE6FD,75:C4B5FD,100:FBCFE8&section=footer&reversal=true&animation=fadeIn" width="100%" alt="Flowing Water Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:E0F2FE,40:BAE6FD,75:C4B5FD,100:FBCFE8&section=footer&reversal=true&animation=fadeIn" width="100%" alt="Flowing Water Footer" />
 
 *"Every expert was once a beginner who refused to give up."* 🌸
 
