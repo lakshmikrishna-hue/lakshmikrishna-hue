@@ -184,11 +184,11 @@
 
     <!-- Text panel on the right. -->
     <g class="shadowText">
-      <text x="760" y="132" class="mono" font-size="17" fill="#BAE6FD">✦  CS STUDENT PROFILE  ✦</text>
+      <text x="760" y="132" class="mono" font-size="17" fill="#BAE6FD">✦  STUDENT   ✦</text>
       <text x="754" y="207" class="serif" font-size="57" font-weight="600" letter-spacing="-.8" fill="#F8FAFC">Lakshmi Krishna</text>
       <path d="M760 235 H1195" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="3 8" opacity=".88"/>
-      <text x="760" y="284" class="serif" font-size="26" fill="#E0F2FE">💧  First-Year Computer Science</text>
-      <text x="760" y="350" class="mono" font-size="16" letter-spacing="1.5" fill="#F8FAFC">PYTHON  ·  WEB APPS  ·</text>
+      <text x="760" y="284" class="serif" font-size="26" fill="#E0F2FE">💧   Computer Science and Engineering </text>
+      <text x="760" y="350" class="mono" font-size="16" letter-spacing="1.5" fill="#F8FAFC">PYTHON  ·  WEB APPS  </text>
     </g>
   </g>
 </svg>
