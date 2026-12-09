@@ -15,16 +15,46 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 <div align="center">
 
 | &nbsp; | &nbsp; |
+| | |
 | :--- | :--- |
-| 🎓 **Status** | First-Year Computer Science Student |
-| 🌸 **Core Focus** | Python Programming · Web Foundations · Git & GitHub |
-| 🌊 **Currently Building** | Simple web applications & deployed Python projects |
-| 📚 **Learning Goal** | Strengthening CS fundamentals and clean coding habits *(evolving over time!)* |
+| 🎓 **Education** | B.Tech in Computer Science & Engineering  (2026–2030) |
+| 🏛️ **Membership** | Student Member — **IEEE** (Engineering in Medicine & Biology Society) |
+| 🏅 **Math Milestone** | Perfect Score (**100/100**) — National Math Olympiad (Class 10) |
+| 📍 **Location** | Attingal, Thiruvananthapuram, Kerala, India |
+| 🗣️ **Languages** | English · Malayalam · Hindi |
+| 🌸 **Core Focus** | Python Programming · Web Development · Git & GitHub |
+| 🌊 **Currently Building** | Deployed Python web applications & hackathon prototypes |
 | 💫 **Pronouns** | She / Her |
 
 </div>
 
 <br/>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **BriefReady** | AI-assisted study & task organization tool built for quick recall | Python, Web | [Repo](https://github.com) |
+| **EarthEcho** | Environmental awareness & data exploration web app | HTML5, CSS3, JS | [Repo](https://github.com) |
+| **BATLIFE** | Interactive web project focused on clean UI and utility | JavaScript, Web | [Repo](https://github.com) |
+| **Shadows of the White Lady** | Game prototype created during Game-On Night | Python / Web | [Repo](https://github.com) |
+
+---
+
+### 🏆 Hackathons, Honors & Achievements
+
+#### 💻 Hackathons & Innovation
+* 🚀 **NASA Space Apps Challenge (2026)** — Collaborated on space and Earth-science problem solving using open NASA datasets.
+* 💻 **CodeAstra India (2026)** — Built an AI-powered productivity(BriefReady) and active-recall study tool under hackathon deadlines.
+* 💡 **Young Innovators Programme (YIP)** — Ideated and prototyped real-world problem-solving solutions through structured innovation sprints.
+
+#### 🎓 Academic & Cultural Honors
+* 🥇 **CBSE School Topper — Class 12 & Class 10** — Ranked 1st in school across both CBSE Senior Secondary and Secondary board examinations.
+* 🏆 **First Prize — District Sahodaya Kalotsav** — Awarded 1st place in **Hindi Versification** (creative poetry composition).
+* 🏅 **Math Milestone** - Perfect Score (**100/100**) — National Math Olympiad (Class 10) 
+---
 
 ## 📚 &nbsp;What I'm Learning & Coursework
 
@@ -65,7 +95,6 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 | 🌙 | **Improve** | Refactor coursework and carry lessons into the next project |
 
 <br/>
-
 
 
 ## 📊 &nbsp;GitHub Activity
