@@ -36,10 +36,10 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **BriefReady** | AI-assisted study & task organization tool built for quick recall | Python, Web | [Repo](https://github.com) |
-| **EarthEcho** | Environmental awareness & data exploration web app | HTML5, CSS3, JS | [Repo](https://github.com) |
-| **BATLIFE** | Interactive web project focused on clean UI and utility | JavaScript, Web | [Repo](https://github.com) |
-| **Shadows of the White Lady** | Game prototype created during Game-On Night | Python / Web | [Repo](https://github.com) |
+| **BriefReady** | AI-assisted study & task organization tool built for quick recall | Python, Web | [BriefReady](https://github.com/lakshmikrishna-hue/CodeAstraHack) |
+| **EarthEcho** | Environmental awareness & data exploration web app | HTML5, CSS3, JS | [EarthEcho](https://github.com/lakshmikrishna-hue/EarthEcho) |
+| **BATLIFE** | Interactive web project focused on clean UI and utility | JavaScript, Web | [BATLIFE](https://github.com/lakshmikrishna-hue/BATLIFE) |
+| **Shadows of the White Lady** | Game prototype created during Game-On Night | Python / Web | [SWL](https://github.com/lakshmikrishna-hue/Shadows-of-White-Lady) |
 
 ---
 
