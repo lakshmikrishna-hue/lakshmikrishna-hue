@@ -17,7 +17,7 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 | &nbsp; | &nbsp; |
 | | |
 | :--- | :--- |
-| 🎓 **Education** | B.Tech in Computer Science & Engineering  (2026–2030) |
+| 🎓 **Education** | B.Tech in Computer Science & Engineering  (2026–2030) - College of Engineering, Attingal |
 | 🏛️ **Membership** | Student Member — **IEEE** (Engineering in Medicine & Biology Society) |
 | 🏅 **Math Milestone** | Perfect Score (**100/100**) — National Math Olympiad (Class 10) |
 | 📍 **Location** | Attingal, Thiruvananthapuram, Kerala, India |
@@ -48,7 +48,7 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 #### 💻 Hackathons & Innovation
 * 🚀 **NASA Space Apps Challenge (2026)** — Collaborated on space and Earth-science problem solving using open NASA datasets.
 * 💻 **CodeAstra India (2026)** — Built an AI-powered productivity(BriefReady) and active-recall study tool under hackathon deadlines.
-* 💡 **Young Innovators Programme (YIP)** — Ideated and prototyped real-world problem-solving solutions through structured innovation sprints.
+* 💡 **Young Innovators Programme (YIP)** — Ideated and prototyped real-world problem-solving solutions through structured innovation sprints (Selected in preliminary round)
 
 #### 🎓 Academic & Cultural Honors
 * 🥇 **CBSE School Topper — Class 12 & Class 10** — Ranked 1st in school across both CBSE Senior Secondary and Secondary board examinations.
@@ -90,9 +90,9 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 | &nbsp; | Stage | Practice |
 | :---: | :--- | :--- |
 | 🌱 | **Study** | Learn core CS principles and read documentation carefully |
-| 🌸 | **Build** | Write small Python scripts and simple web apps from scratch |
-| 🌊 | **Debug** | Trace errors patiently and understand how things work under the hood |
-| 🌙 | **Improve** | Refactor coursework and carry lessons into the next project |
+| 🌸 | **Build** | Rewrite small functions by hand as my Python and web skills grow |
+| 🌊 | **Debug** | Read AI-generated code line by line to understand how errors happen and how things work |
+| 🌙 | **Improve** | Rewrite small functions by hand as my Python and web skills grow |
 
 <br/>
 
