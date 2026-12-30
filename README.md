@@ -54,7 +54,7 @@ Hi there 👋 I'm **Lakshmi Krishna**, a **First-Year Computer Science Student**
 
 ## 👩‍🎓 &nbsp;More About Me
 
-- [Lakshmi Krishna](https://flying-lemur-007dxc.my.canva.site/)
+- [Lakshmi Krishna](http://127.0.0.1:5500/)
 <br/>
 
 ## 🌙 &nbsp;Tech Stack & Tools
